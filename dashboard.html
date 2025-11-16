@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TaskBuddy — Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="logo"><img src="assets/logo.svg" alt="TaskBuddy logo" /></div>
+    <nav><a href="index.html">Home</a> <a href="offers.html">Offers</a></nav>
+  </header>
+
+  <main class="container">
+    <h1>Your Dashboard</h1>
+    <p id="welcome">Welcome, guest. Sign up to track referrals and withdraw.</p>
+
+    <div class="card">
+      <h3>Referral Link</h3>
+      <input id="refLink" readonly value="https://your-site.example/?ref=yourname" />
+      <button id="copyBtn">Copy Referral</button>
+    </div>
+
+    <div class="card">
+      <h3>My Balance</h3>
+      <p id="balance">₹0</p>
+    </div>
+
+    <div class="card">
+      <h3>Withdraw</h3>
+      <p>To withdraw, send screenshot of completed offers to our Telegram and we will review.</p>
+    </div>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
